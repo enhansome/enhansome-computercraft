@@ -42,7 +42,7 @@
                 "open_issues": 0,
                 "owner": "znepb",
                 "repo": "roadworks",
-                "stars": 9,
+                "stars": 10,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:39:36.875Z"
@@ -949,7 +949,7 @@
                 "open_issues": 27,
                 "owner": "MikaylaFischler",
                 "repo": "cc-mek-scada",
-                "stars": 662,
+                "stars": 664,
                 "topics": [
                   "cc-tweaked",
                   "comptuercraft",
@@ -1336,7 +1336,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:53:51.382Z",
+    "last_updated": "2026-11-28T21:51:19.625Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful libraries, programs, literature, and mods for ComputerCraft and its forks.",

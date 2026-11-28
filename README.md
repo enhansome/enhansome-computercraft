@@ -69,7 +69,7 @@ A note on abbreviations: `CC` is ComputerCraft, `CC:T` is ComputerCraft: Tweaked
 ### Add-on mods
 
 * [sc-peripherals](https://github.com/SwitchCraftCC/sc-peripherals) ⚠️ Archived - A mod that adds 3D printers which allow creating custom blocks and posters.
-* [Roadworks](https://github.com/znepb/Roadworks) ⭐ 9 | 🐛 0 | 🌐 Kotlin | 📅 2025-02-21 - A mod that adds traffic lights controllable by ComputerCraft.
+* [Roadworks](https://github.com/znepb/Roadworks) ⭐ 10 | 🐛 0 | 🌐 Kotlin | 📅 2025-02-21 - A mod that adds traffic lights controllable by ComputerCraft.
 * [Advanced Peripherals](https://www.curseforge.com/minecraft/mc-mods/advanced-peripherals) -  A mod which adds various peripherals and APIs for interacting with other mods.
 * [Classic Peripherals](https://modrinth.com/mod/classicperipherals) - A mod which adds various peripherals, including a Radio Tower (for long-range communication; Ender Modems are nerfed) and a Cryptographic Accelerator (providing methods for cryptographic operations).
 * [Computronics](https://wiki.vexatos.com/wiki:computronics) -  A mod which adds various peripherals, notably for detecting events in the world and for manipulation of sound.
@@ -174,7 +174,7 @@ A note on abbreviations: `CC` is ComputerCraft, `CC:T` is ComputerCraft: Tweaked
 
 > Note: This section contains programs which are exclusive to a mod and would not make sense in the Utilities section.
 
-* [`cc-mek-scada`](https://github.com/MikaylaFischler/cc-mek-scada) ⭐ 662 | 🐛 27 | 🌐 Lua | 📅 2026-11-22 - Configurable control system for Mekanism fission reactors.
+* [`cc-mek-scada`](https://github.com/MikaylaFischler/cc-mek-scada) ⭐ 664 | 🐛 27 | 🌐 Lua | 📅 2026-11-22 - Configurable control system for Mekanism fission reactors.
 * [DraconicControl](https://pastebin.com/UqVHTht5) -  Allows controlling Draconic Evolution's Draconic Reactor from a computer.
 * [ReactorControl and TurbineControl](https://pastebin.com/p4zeq7Ma) -  Automatic management of reactors and turbines in Big Reactors.
   * [ReactorControl patched](https://pastebin.com/2ZrbnH5w) -  The preceeding program uses the `parallel` API recursively, which could cause it to break. A patch has been developed to fix this.
@@ -275,4 +275,4 @@ A note on abbreviations: `CC` is ComputerCraft, `CC:T` is ComputerCraft: Tweaked
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
