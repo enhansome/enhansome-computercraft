@@ -402,7 +402,7 @@
                 "open_issues": 0,
                 "owner": "migeyel",
                 "repo": "ecnet",
-                "stars": 36,
+                "stars": 37,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:39:36.875Z"
@@ -714,7 +714,7 @@
                 "open_issues": 0,
                 "owner": "Xella37",
                 "repo": "CC-Minecraft",
-                "stars": 12,
+                "stars": 13,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:39:36.875Z"
@@ -809,7 +809,7 @@
                 "open_issues": 0,
                 "owner": "knijn",
                 "repo": "cos",
-                "stars": 8,
+                "stars": 9,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:39:36.875Z"
@@ -1250,10 +1250,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2024-08-11T17:32:00Z",
-                "open_issues": 52,
+                "open_issues": 51,
                 "owner": "LewisJEllis",
                 "repo": "awesome-lua",
-                "stars": 4597,
+                "stars": 4598,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:39:36.875Z"
@@ -1274,7 +1274,7 @@
                 "open_issues": 0,
                 "owner": "hengestone",
                 "repo": "lua-languages",
-                "stars": 695,
+                "stars": 694,
                 "topics": [
                   "javascript-transpiler",
                   "lisp",
@@ -1336,7 +1336,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:54:35.766Z",
+    "last_updated": "2026-12-01T04:58:54.361Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful libraries, programs, literature, and mods for ComputerCraft and its forks.",
