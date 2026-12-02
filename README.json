@@ -1336,7 +1336,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:58:54.361Z",
+    "last_updated": "2026-12-02T12:37:20.289Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful libraries, programs, literature, and mods for ComputerCraft and its forks.",
@@ -1344,7 +1344,7 @@
       "id": 531244630,
       "language": "Just",
       "license": "CC-BY-SA-4.0",
-      "last_commit": "2026-11-01T15:26:50Z",
+      "last_commit": "2026-12-02T06:06:56Z",
       "open_issues": 4,
       "owner": "tomodachi94",
       "repo": "awesome-computercraft",
